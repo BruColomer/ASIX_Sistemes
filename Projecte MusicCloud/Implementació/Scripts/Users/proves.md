@@ -3,11 +3,13 @@
 2. Crear usuaris dins diferents ou
 3. Unir els usuaris als grups
 
+
+
 >Casos nonormals
-1. La ruta de les dades no ecsisteix
+1. La ruta de les dades no ecsisteix (fet)
 2. La ruta de creaio de l'usuari no existeix (la uo)
 3. L'usuari s'intenta unir a un grup que no existeix
 4. L'usuari ja existeix
 5. Existeix pero en un altre uo
-6. Falten dades al csv
-7. Els fitxers de logs no existeix
+6. Falten dades al csv 
+7. Els fitxers de logs no existeix (fet)
