@@ -1,0 +1,36 @@
+2026-12-01 17:01:29 [INFO] Script executat
+2026-12-01 17:01:29 [INFO] Usuari USR_ACiurans creat a OU=UO_Direccio,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:29 [INFO] Usuari USR_ACiurans afegit a GG_Direccio
+2026-12-01 17:01:29 [INFO] Usuari USR_RTornil creat a OU=UO_Direccio,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:29 [INFO] Usuari USR_RTornil afegit a GG_Direccio
+2026-12-01 17:01:29 [INFO] Usuari USR_DGasso creat a OU=UO_Administracio,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_DGasso afegit a GG_Administracio
+2026-12-01 17:01:30 [INFO] Usuari USR_LMacias creat a OU=UO_Administracio,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_LMacias afegit a GG_Administracio_Caps
+2026-12-01 17:01:30 [INFO] Usuari USR_EBirosta creat a OU=UO_Suport_Tecnic,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_EBirosta afegit a GG_Suport_Tecnic
+2026-12-01 17:01:30 [INFO] Usuari USR_AZuriguel creat a OU=UO_Suport_Tecnic,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_AZuriguel afegit a GG_Suport_Tecnic
+2026-12-01 17:01:30 [INFO] Usuari USR_LRichart creat a OU=UO_Suport_Tecnic,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_LRichart afegit a GG_Suport_Tecnic_Caps
+2026-12-01 17:01:30 [INFO] Usuari USR_RAlberch creat a OU=UO_Produccio_Musical,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_RAlberch afegit a GG_Produccio_Musical
+2026-12-01 17:01:30 [INFO] Usuari USR_GAdella creat a OU=UO_Produccio_Musical,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_GAdella afegit a GG_Produccio_Musical
+2026-12-01 17:01:30 [INFO] Usuari USR_MReglat creat a OU=UO_Produccio_Musical,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_MReglat afegit a GG_Produccio_Musical_Caps
+2026-12-01 17:01:30 [INFO] Usuari USR_AMonclus creat a OU=UO_Produccio_Musical,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_AMonclus afegit a GG_Produccio_Musical
+2026-12-01 17:01:30 [INFO] Usuari USR_CMolins creat a OU=UO_Produccio_Musical,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_CMolins afegit a GG_Produccio_Musical
+2026-12-01 17:01:30 [INFO] Usuari USR_EGalcera creat a OU=UO_Produccio_Musical,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_EGalcera afegit a GG_Produccio_Musical
+2026-12-01 17:01:30 [INFO] Usuari USR_TCostas creat a OU=UO_Informatica,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_TCostas afegit a GG_Informatica_Caps
+2026-12-01 17:01:30 [INFO] Usuari USR_ASoriano creat a OU=UO_Informatica,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_ASoriano afegit a GG_Informatica
+2026-12-01 17:01:30 [INFO] Usuari USR_PEspinalt creat a OU=UO_Externs,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_PEspinalt afegit a GG_Externs
+2026-12-01 17:01:30 [INFO] Usuari USR_NBages creat a OU=UO_Externs,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local
+2026-12-01 17:01:30 [INFO] Usuari USR_NBages afegit a GG_Externs
+2026-12-01 17:01:30 [INFO] Script finalitzat
