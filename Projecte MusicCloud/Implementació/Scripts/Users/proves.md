@@ -8,7 +8,7 @@
 >Casos nonormals
 1. La ruta de les dades no ecsisteix (fet)
 2. La ruta de creaio de l'usuari no existeix (la uo)
-3. L'usuari s'intenta unir a un grup que no existeix
+3. L'usuari s'intenta unir a un grup que no existeix (fet)
 4. L'usuari ja existeix
 5. Existeix pero en un altre uo
 6. Falten dades al csv 

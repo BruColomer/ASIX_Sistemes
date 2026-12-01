@@ -34,7 +34,14 @@ function entrar-grup {
         [parameter(mandatory=$true)]
         [string]$grup
     )
-    Add-ADGroupMember -Identity $grup -Members $usuari
+    try {
+        Add-ADGroupMember -Identity $grup -Members $usuari -ErrorAction Stop
+    }
+    catch {
+        registrar-log "ERR" "$_"
+        return
+    }
+    registrar-log "INFO" "Usuari $usuari afegit a $grup"
 }
 function registrar-log {
     param(
@@ -97,7 +104,6 @@ foreach ($linia in Import-Csv $fitxer) {
     registrar-log "INFO" "Usuari $usuari creat a $ruta"
 
     entrar-grup -usuari $usuari -grup $grups
-    registrar-log "INFO" "Usuari $usuari afegit a $grups"
 }
 
 registrar-log "INFO" "Script finalitzat"
