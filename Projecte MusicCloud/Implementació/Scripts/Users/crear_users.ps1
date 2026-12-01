@@ -26,6 +26,16 @@ function crear-usuari {
         -Enabled $true
 }
 
+function entrar-grup {
+    param(
+        [parameter(mandatory=$true)]
+        [string]$usuari,
+        [parameter(mandatory=$true)]
+        [string]$grup
+    )
+    Add-ADGroupMember -Identity $grup -Members $usuari
+}
+
 ################# Main ##################
 
 foreach ($linia in Import-Csv $fitxer) {
@@ -37,5 +47,5 @@ foreach ($linia in Import-Csv $fitxer) {
 
     crear-usuari -usuari $usuari -nom $nom -cognom $cognom -ruta $ruta
 
-    Add-ADGroupMember -Identity $grups -Members $usuari
+    entrar-grup -usuari $usuari -grup $grups
 }
