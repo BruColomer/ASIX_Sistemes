@@ -20,5 +20,8 @@ foreach ($linia in Import-Csv $fitxer) {
         -ChangePasswordAtLogon $true `
         -AccountPassword (ConvertTo-SecureString "Musiccloud2026" -AsPlainText -Force) `
         -Enabled $true 
+    
+    Add-ADGroupMember -Identity $grups -Members $usuari
+
 }
 
