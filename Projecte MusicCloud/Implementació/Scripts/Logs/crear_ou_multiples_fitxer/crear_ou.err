@@ -1,0 +1,6 @@
+registrar_log: C:\Users\Administrator\scripts\Unitats organitzatives\crear_ou_multiples_fitxer.ps1:92:9
+Line |
+  92 |          registrar_log "ERR" "$_"
+     |          ~~~~~~~~~~~~~~~~~~~~~~~~
+     | 2026-11-19 16:37:19 [ERR] A value for the attribute was not in the acceptable range of values.
+
