@@ -10,3 +10,4 @@
 4. L'usuari ja existeix
 5. Existeix pero en un altre uo
 6. Falten dades al csv
+7. Els fitxers de logs no existeix
