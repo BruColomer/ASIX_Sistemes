@@ -51,9 +51,29 @@ function registrar-log {
         "ERR" { Write-Error "$data [ERR] $missatge" 2>> "$logs\crear_users.err" }
     }
 }
+function provar-ruta-logs {
+    if (-not (Test-Path $logs)) {
+        try {
+            New-Item -ItemType Directory -Path $logs -ErrorAction Stop | Out-Null
+        }
+        catch {
+            exit
+        }
+    }
+    if (-not (Test-Path "$logs\crear_users.log")) {
+        New-Item -ItemType File -Path "$logs\crear_users.log" | Out-Null
+    }
+    if (-not (Test-Path "$logs\crear_users.warn")) {
+        New-Item -ItemType File -Path "$logs\crear_users.warn" | Out-Null
+    }
+    if (-not (Test-Path "$logs\crear_users.err")) {
+        New-Item -ItemType File -Path "$logs\crear_users.err" | Out-Null
+    }
+}
 
 ################# Main ##################
 
+provar-ruta-logs
 registrar-log "INFO" "Script executat"
 
 foreach ($linia in Import-Csv $fitxer) {
