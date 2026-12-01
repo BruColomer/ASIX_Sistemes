@@ -48,7 +48,7 @@ function registrar-log {
     switch ($nivell) {
         "INFO" { Write-Information "$data [INFO] $missatge" 6>> "$logs\crear_users.log" }
         "WARN" { Write-Warning "$data [WARN] $missatge" 3>> "$logs\crear_users.warn" }
-        "ERR" { Write-Error "$data [ERR] $missatge" 2>> "$logs\crear_users.err" }
+        "ERR" { (Write-Error "$data [ERR] $missatge" 2>&1).ToString() >> "$logs\crear_users.err" }
     }
 }
 function provar-ruta-logs {
