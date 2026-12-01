@@ -3,11 +3,22 @@ param(
     [string]$fitxer = "C:\Users\Administrator\Scripts\Dades\usrs_a_crear.csv"
 )
 
-foreach ($linia in Get-Content $fitxer) {
-    $usuari = $linia[0]
-    $nom = $linia[1]
-    $cognom = $linia[2]
-    $ruta = $linia[3]
-    $grups = $linia[4]
+foreach ($linia in Import-Csv $fitxer) {
+    $usuari = $linia.USUARI
+    $nom = $linia.NOM
+    $cognom = $linia.COGNOM
+    $ruta = $linia.RUTA
+    $grups = $linia.GRUPS
+
+    New-AdUser `
+        -Name "$nom $cognom" `
+        -GivenName $nom `
+        -Surname $cognom `
+        -SamAccountName $usuari `
+        -UserPrincipalName "$nom.$cognom@musiccloud.local" `
+        -Path $ruta `
+        -ChangePasswordAtLogon $true `
+        -AccountPassword (ConvertTo-SecureString "Musiccloud2026" -AsPlainText -Force) `
+        -Enabled $true 
 }
 
