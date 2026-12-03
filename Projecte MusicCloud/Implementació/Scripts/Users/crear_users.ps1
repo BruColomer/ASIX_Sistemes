@@ -30,11 +30,12 @@ function crear-usuari {
             -ErrorAction Stop
     }
     catch {
-        # Error en cas que no es trovi la ruta 
+        #  no es trovi la ruta 
         registrar-log "ERR" "$_"
-        return
+        return $false
     }
-    registrar-log "INFO" "Usuari $usuari creat a $ruta"
+    registrar-log "INFO" "Usuari $usuari creat a la ruta $ruta"
+    return $true
 }
 function entrar-grup {
     param(
@@ -109,11 +110,11 @@ foreach ($linia in Import-Csv $fitxer) {
     $ruta = $linia.RUTA
     $grups = $linia.GRUPS
 
-    #Crear el usuari  
-    crear-usuari -usuari $usuari -nom $nom -cognom $cognom -ruta $ruta
-
-    #Afegir el usuari al grup
-    entrar-grup -usuari $usuari -grup $grups
+    #Crear el usuari
+    if (crear-usuari -usuari $usuari -nom $nom -cognom $cognom -ruta $ruta) {
+        #Afegir el usuari al grup
+        entrar-grup -usuari $usuari -grup $grups
+    }
 }
 
 registrar-log "INFO" "Script finalitzat"

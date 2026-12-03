@@ -13,4 +13,4 @@
 5. Existeix pero en un altre uo (fet)
 6. Falten dades al csv 
 7. Els fitxers de logs no existeix (fet)
-8. si el user falla de crear i hi ha un altre amb aquell nom afagira el usuari original a el grup de aquest tambe.
+8. si el user falla de crear i hi ha un altre amb aquell nom afagira el usuari original a el grup de aquest tambe. (fet)
