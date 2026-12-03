@@ -14,8 +14,15 @@ function crear-usuari {
         [parameter(mandatory=$true)]
         [string]$cognom,
         [parameter(mandatory=$false)]
-        [string]$ruta = "CN=Users,DC=musiccloud,DC=local"
+        [string]$ruta
     )
+    # ho poso aqui perque powershell passa un parametre buid a la funcio i es detecta com si fos un valor qun en realitat esta buida la ruta
+    if (-not $ruta) {
+        $ruta = "CN=Users,DC=musiccloud,DC=local"
+        registrar-log "WARN" "Usuari $usuari, es posa a la ruta $ruta"
+    }
+    #
+
     try {
         New-AdUser `
             -Name "$nom $cognom" `

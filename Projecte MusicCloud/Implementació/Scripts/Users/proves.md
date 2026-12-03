@@ -11,6 +11,6 @@
 3. L'usuari s'intenta unir a un grup que no existeix (fet)
 4. L'usuari ja existeix (fet)
 5. Existeix pero en un altre uo (fet)
-6. Falten dades al csv 
+6. Falten dades al csv (fet)
 7. Els fitxers de logs no existeix (fet)
 8. si el user falla de crear i hi ha un altre amb aquell nom afagira el usuari original a el grup de aquest tambe. (fet)
