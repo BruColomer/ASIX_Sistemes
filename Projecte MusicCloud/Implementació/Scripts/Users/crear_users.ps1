@@ -16,16 +16,25 @@ function crear-usuari {
         [parameter(mandatory=$true)]
         [string]$ruta
     )
-    New-AdUser `
-        -Name "$nom $cognom" `
-        -GivenName $nom `
-        -Surname $cognom `
-        -SamAccountName $usuari `
-        -UserPrincipalName "$nom.$cognom@musiccloud.local" `
-        -Path $ruta `
-        -ChangePasswordAtLogon $true `
-        -AccountPassword (ConvertTo-SecureString "Musiccloud2026" -AsPlainText -Force) `
-        -Enabled $true
+    try {
+        New-AdUser `
+            -Name "$nom $cognom" `
+            -GivenName $nom `
+            -Surname $cognom `
+            -SamAccountName $usuari `
+            -UserPrincipalName "$nom.$cognom@musiccloud.local" `
+            -Path $ruta `
+            -ChangePasswordAtLogon $true `
+            -AccountPassword (ConvertTo-SecureString "Musiccloud2026" -AsPlainText -Force) `
+            -Enabled $true `
+            -ErrorAction Stop
+    }
+    catch {
+        # Error en cas que no es trovi la ruta 
+        registrar-log "ERR" "$_"
+        return
+    }
+    registrar-log "INFO" "Usuari $usuari creat a $ruta"
 }
 function entrar-grup {
     param(
@@ -100,9 +109,10 @@ foreach ($linia in Import-Csv $fitxer) {
     $ruta = $linia.RUTA
     $grups = $linia.GRUPS
 
+    #Crear el usuari  
     crear-usuari -usuari $usuari -nom $nom -cognom $cognom -ruta $ruta
-    registrar-log "INFO" "Usuari $usuari creat a $ruta"
 
+    #Afegir el usuari al grup
     entrar-grup -usuari $usuari -grup $grups
 }
 
