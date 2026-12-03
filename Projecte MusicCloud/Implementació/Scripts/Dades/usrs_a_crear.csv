@@ -1,6 +1,6 @@
 USUARI,NOM,COGNOM,RUTA,GRUPS
 USR_ACiurans,Aina,Ciurans,"OU=UO_Direccio,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local",GG_Direccio
-USR_ACiurans,Aina,Ciurans,"OU=UO_Direccio,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local",GG_Direccio
+USR_ACiurans,Aina,Ciurans,"OU=UO_Externs,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local",GG_Externs
 USR_RTornil,Rut,Tornil,"OU=UO_Direccio,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local",GG_Direccio
 USR_DGasso,Didac,Gasso,"OU=UO_Administracio,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local",GG_Administracio
 USR_LMacias,Laia,Macias,"OU=UO_Administracio,OU=UO_Usuaris,OU=UO_MusicCloud,DC=musiccloud,DC=local",GG_Administracio_Caps
