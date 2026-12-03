@@ -1,6 +1,6 @@
 param(
     [Parameter(Mandatory=$false)]
-    [string]$fitxer = "C:\Users\Administrator\Scripts\Dades\usrs_a_crear.csv"
+    [string]$fitxer = "C:\Users\Administrator\Scripts\Dades\usrs_a_crear.csv", 
 )
 
 $logs = "C:\Users\Administrator\Scripts\Logs\crear_users"
@@ -13,8 +13,8 @@ function crear-usuari {
         [string]$nom,
         [parameter(mandatory=$true)]
         [string]$cognom,
-        [parameter(mandatory=$true)]
-        [string]$ruta
+        [parameter(mandatory=$false)]
+        [string]$ruta  = "CN=Users,DC=musiccloud,DC=local"
     )
     try {
         New-AdUser `
