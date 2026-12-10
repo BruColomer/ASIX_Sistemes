@@ -24,4 +24,11 @@ foreach ($linia in Import-Csv $fitxer) {
     New-ADGroup -Name "DL_${nom_grup}_ADM" `
         -Path "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local" `
         -GroupScope DomainLocal
+
+    # assignar permisos a dl
+    $directori = "$ruta\$carpeta"
+    # Oi, ci fa que tambe s'apliqui a les subcarpetes
+    icacls $directori /grant "DL_${nom_grup}_R:(OI)(CI)RX"
+    icacls $directori /grant "DL_${nom_grup}_RW:(OI)(CI)M"
+    icacls $directori /grant "DL_${nom_grup}_ADM:(OI)(CI)F"
 }
