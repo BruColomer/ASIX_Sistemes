@@ -1,7 +1,7 @@
 Casos normals:
-- Es creen els fitxers amb els noms correspoennts
-- Es creen els fitxers a les rutes corresponents
-- S'assignen els grups dl de permisos a cada fitxer
+- Es creen els fitxers amb els noms correspoennts (fet)
+- Es creen els fitxers a les rutes corresponents (fet)
+- S'assignen els grups dl de permisos a cada fitxer (fet)
 
 Casos no normals:
 - El nom del fitxer ja existeix a la mateixa ruta

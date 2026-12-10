@@ -1,0 +1,268 @@
+2026-12-10 16:39:01 [INFO] Script executat
+2026-12-10 16:39:01 [INFO] Carpeta musiccloud creada C:\
+2026-12-10 16:39:01 [INFO] Grup DL_MusicCloud_R creat
+2026-12-10 16:39:01 [INFO] Grup DL_MusicCloud_RW creat
+2026-12-10 16:39:01 [INFO] Grup DL_MusicCloud_ADM creat
+2026-12-10 16:39:01 [INFO] Permis RX de DL_MusicCloud_R posat a C:\\musiccloud
+2026-12-10 16:39:01 [INFO] Permis M de DL_MusicCloud_RW posat a C:\\musiccloud
+2026-12-10 16:39:01 [INFO] Permis F de DL_MusicCloud_ADM posat a C:\\musiccloud
+2026-12-10 16:39:01 [INFO] Carpeta comu creada C:\musiccloud
+2026-12-10 16:39:01 [INFO] Grup DL_Comu_R creat
+2026-12-10 16:39:01 [INFO] Grup DL_Comu_RW creat
+2026-12-10 16:39:01 [INFO] Grup DL_Comu_ADM creat
+2026-12-10 16:39:01 [INFO] Permis RX de DL_Comu_R posat a C:\musiccloud\comu
+2026-12-10 16:39:01 [INFO] Permis M de DL_Comu_RW posat a C:\musiccloud\comu
+2026-12-10 16:39:01 [INFO] Permis F de DL_Comu_ADM posat a C:\musiccloud\comu
+2026-12-10 16:39:01 [INFO] Carpeta intercanvi creada C:\musiccloud\comu
+2026-12-10 16:39:01 [INFO] Grup DL_ComuIntercanvi_R creat
+2026-12-10 16:39:01 [INFO] Grup DL_ComuIntercanvi_RW creat
+2026-12-10 16:39:01 [INFO] Grup DL_ComuIntercanvi_ADM creat
+2026-12-10 16:39:01 [INFO] Permis RX de DL_ComuIntercanvi_R posat a C:\musiccloud\comu\intercanvi
+2026-12-10 16:39:01 [INFO] Permis M de DL_ComuIntercanvi_RW posat a C:\musiccloud\comu\intercanvi
+2026-12-10 16:39:01 [INFO] Permis F de DL_ComuIntercanvi_ADM posat a C:\musiccloud\comu\intercanvi
+2026-12-10 16:39:01 [INFO] Carpeta plantilles creada C:\musiccloud\comu
+2026-12-10 16:39:01 [INFO] Grup DL_ComuPlantilles_R creat
+2026-12-10 16:39:01 [INFO] Grup DL_ComuPlantilles_RW creat
+2026-12-10 16:39:01 [INFO] Grup DL_ComuPlantilles_ADM creat
+2026-12-10 16:39:01 [INFO] Permis RX de DL_ComuPlantilles_R posat a C:\musiccloud\comu\plantilles
+2026-12-10 16:39:01 [INFO] Permis M de DL_ComuPlantilles_RW posat a C:\musiccloud\comu\plantilles
+2026-12-10 16:39:01 [INFO] Permis F de DL_ComuPlantilles_ADM posat a C:\musiccloud\comu\plantilles
+2026-12-10 16:39:01 [INFO] Carpeta comunicats creada C:\musiccloud\comu
+2026-12-10 16:39:01 [INFO] Grup DL_ComuComunicats_R creat
+2026-12-10 16:39:01 [INFO] Grup DL_ComuComunicats_RW creat
+2026-12-10 16:39:01 [INFO] Grup DL_ComuComunicats_ADM creat
+2026-12-10 16:39:01 [INFO] Permis RX de DL_ComuComunicats_R posat a C:\musiccloud\comu\comunicats
+2026-12-10 16:39:01 [INFO] Permis M de DL_ComuComunicats_RW posat a C:\musiccloud\comu\comunicats
+2026-12-10 16:39:01 [INFO] Permis F de DL_ComuComunicats_ADM posat a C:\musiccloud\comu\comunicats
+2026-12-10 16:39:01 [INFO] Carpeta interdepartamental creada C:\musiccloud\comu
+2026-12-10 16:39:01 [INFO] Grup DL_ComuInterdepartamental_R creat
+2026-12-10 16:39:01 [INFO] Grup DL_ComuInterdepartamental_RW creat
+2026-12-10 16:39:01 [INFO] Grup DL_ComuInterdepartamental_ADM creat
+2026-12-10 16:39:01 [INFO] Permis RX de DL_ComuInterdepartamental_R posat a C:\musiccloud\comu\interdepartamental
+2026-12-10 16:39:01 [INFO] Permis M de DL_ComuInterdepartamental_RW posat a C:\musiccloud\comu\interdepartamental
+2026-12-10 16:39:01 [INFO] Permis F de DL_ComuInterdepartamental_ADM posat a C:\musiccloud\comu\interdepartamental
+2026-12-10 16:39:01 [INFO] Carpeta departaments creada C:\musiccloud
+2026-12-10 16:39:02 [INFO] Grup DL_Departaments_R creat
+2026-12-10 16:39:02 [INFO] Grup DL_Departaments_RW creat
+2026-12-10 16:39:02 [INFO] Grup DL_Departaments_ADM creat
+2026-12-10 16:39:02 [INFO] Permis RX de DL_Departaments_R posat a C:\musiccloud\departaments
+2026-12-10 16:39:02 [INFO] Permis M de DL_Departaments_RW posat a C:\musiccloud\departaments
+2026-12-10 16:39:02 [INFO] Permis F de DL_Departaments_ADM posat a C:\musiccloud\departaments
+2026-12-10 16:39:02 [INFO] Carpeta direccio creada C:\musiccloud\departaments
+2026-12-10 16:39:02 [INFO] Grup DL_Direccio_R creat
+2026-12-10 16:39:02 [INFO] Grup DL_Direccio_RW creat
+2026-12-10 16:39:02 [INFO] Grup DL_Direccio_ADM creat
+2026-12-10 16:39:02 [INFO] Permis RX de DL_Direccio_R posat a C:\musiccloud\departaments\direccio
+2026-12-10 16:39:02 [INFO] Permis M de DL_Direccio_RW posat a C:\musiccloud\departaments\direccio
+2026-12-10 16:39:02 [INFO] Permis F de DL_Direccio_ADM posat a C:\musiccloud\departaments\direccio
+2026-12-10 16:39:02 [INFO] Carpeta compartida creada C:\musiccloud\departaments\direccio
+2026-12-10 16:39:02 [INFO] Grup DL_DireccioCompartida_R creat
+2026-12-10 16:39:02 [INFO] Grup DL_DireccioCompartida_RW creat
+2026-12-10 16:39:02 [INFO] Grup DL_DireccioCompartida_ADM creat
+2026-12-10 16:39:02 [INFO] Permis RX de DL_DireccioCompartida_R posat a C:\musiccloud\departaments\direccio\compartida
+2026-12-10 16:39:02 [INFO] Permis M de DL_DireccioCompartida_RW posat a C:\musiccloud\departaments\direccio\compartida
+2026-12-10 16:39:02 [INFO] Permis F de DL_DireccioCompartida_ADM posat a C:\musiccloud\departaments\direccio\compartida
+2026-12-10 16:39:02 [INFO] Carpeta gestio_departament creada C:\musiccloud\departaments\direccio
+2026-12-10 16:39:02 [INFO] Grup DL_DireccioGestioDepartament_R creat
+2026-12-10 16:39:02 [INFO] Grup DL_DireccioGestioDepartament_RW creat
+2026-12-10 16:39:02 [INFO] Grup DL_DireccioGestioDepartament_ADM creat
+2026-12-10 16:39:02 [INFO] Permis RX de DL_DireccioGestioDepartament_R posat a C:\musiccloud\departaments\direccio\gestio_departament
+2026-12-10 16:39:02 [INFO] Permis M de DL_DireccioGestioDepartament_RW posat a C:\musiccloud\departaments\direccio\gestio_departament
+2026-12-10 16:39:02 [INFO] Permis F de DL_DireccioGestioDepartament_ADM posat a C:\musiccloud\departaments\direccio\gestio_departament
+2026-12-10 16:39:02 [INFO] Carpeta confidencial creada C:\musiccloud\departaments\direccio
+2026-12-10 16:39:02 [INFO] Grup DL_DireccioConfidencial_R creat
+2026-12-10 16:39:02 [INFO] Grup DL_DireccioConfidencial_RW creat
+2026-12-10 16:39:02 [INFO] Grup DL_DireccioConfidencial_ADM creat
+2026-12-10 16:39:02 [INFO] Permis RX de DL_DireccioConfidencial_R posat a C:\musiccloud\departaments\direccio\confidencial
+2026-12-10 16:39:02 [INFO] Permis M de DL_DireccioConfidencial_RW posat a C:\musiccloud\departaments\direccio\confidencial
+2026-12-10 16:39:02 [INFO] Permis F de DL_DireccioConfidencial_ADM posat a C:\musiccloud\departaments\direccio\confidencial
+2026-12-10 16:39:02 [INFO] Carpeta administracio creada C:\musiccloud\departaments
+2026-12-10 16:39:02 [INFO] Grup DL_Administracio_R creat
+2026-12-10 16:39:02 [INFO] Grup DL_Administracio_RW creat
+2026-12-10 16:39:02 [INFO] Grup DL_Administracio_ADM creat
+2026-12-10 16:39:02 [INFO] Permis RX de DL_Administracio_R posat a C:\musiccloud\departaments\administracio
+2026-12-10 16:39:02 [INFO] Permis M de DL_Administracio_RW posat a C:\musiccloud\departaments\administracio
+2026-12-10 16:39:02 [INFO] Permis F de DL_Administracio_ADM posat a C:\musiccloud\departaments\administracio
+2026-12-10 16:39:02 [INFO] Carpeta compartida creada C:\musiccloud\departaments\administracio
+2026-12-10 16:39:02 [INFO] Grup DL_AdministracioCompartida_R creat
+2026-12-10 16:39:02 [INFO] Grup DL_AdministracioCompartida_RW creat
+2026-12-10 16:39:02 [INFO] Grup DL_AdministracioCompartida_ADM creat
+2026-12-10 16:39:02 [INFO] Permis RX de DL_AdministracioCompartida_R posat a C:\musiccloud\departaments\administracio\compartida
+2026-12-10 16:39:02 [INFO] Permis M de DL_AdministracioCompartida_RW posat a C:\musiccloud\departaments\administracio\compartida
+2026-12-10 16:39:02 [INFO] Permis F de DL_AdministracioCompartida_ADM posat a C:\musiccloud\departaments\administracio\compartida
+2026-12-10 16:39:02 [INFO] Carpeta gestio_departament creada C:\musiccloud\departaments\administracio
+2026-12-10 16:39:02 [INFO] Grup DL_AdministracioGestioDepartament_R creat
+2026-12-10 16:39:02 [INFO] Grup DL_AdministracioGestioDepartament_RW creat
+2026-12-10 16:39:02 [INFO] Grup DL_AdministracioGestioDepartament_ADM creat
+2026-12-10 16:39:02 [INFO] Permis RX de DL_AdministracioGestioDepartament_R posat a C:\musiccloud\departaments\administracio\gestio_departament
+2026-12-10 16:39:02 [INFO] Permis M de DL_AdministracioGestioDepartament_RW posat a C:\musiccloud\departaments\administracio\gestio_departament
+2026-12-10 16:39:02 [INFO] Permis F de DL_AdministracioGestioDepartament_ADM posat a C:\musiccloud\departaments\administracio\gestio_departament
+2026-12-10 16:39:02 [INFO] Carpeta documentacio_interna creada C:\musiccloud\departaments\administracio
+2026-12-10 16:39:02 [INFO] Grup DL_AdministracioDocumentacioInterna_R creat
+2026-12-10 16:39:02 [INFO] Grup DL_AdministracioDocumentacioInterna_RW creat
+2026-12-10 16:39:02 [INFO] Grup DL_AdministracioDocumentacioInterna_ADM creat
+2026-12-10 16:39:02 [INFO] Permis RX de DL_AdministracioDocumentacioInterna_R posat a C:\musiccloud\departaments\administracio\documentacio_interna
+2026-12-10 16:39:02 [INFO] Permis M de DL_AdministracioDocumentacioInterna_RW posat a C:\musiccloud\departaments\administracio\documentacio_interna
+2026-12-10 16:39:02 [INFO] Permis F de DL_AdministracioDocumentacioInterna_ADM posat a C:\musiccloud\departaments\administracio\documentacio_interna
+2026-12-10 16:39:02 [INFO] Carpeta suport_tecnic creada C:\musiccloud\departaments
+2026-12-10 16:39:02 [INFO] Grup DL_SuportTecnic_R creat
+2026-12-10 16:39:02 [INFO] Grup DL_SuportTecnic_RW creat
+2026-12-10 16:39:02 [INFO] Grup DL_SuportTecnic_ADM creat
+2026-12-10 16:39:02 [INFO] Permis RX de DL_SuportTecnic_R posat a C:\musiccloud\departaments\suport_tecnic
+2026-12-10 16:39:02 [INFO] Permis M de DL_SuportTecnic_RW posat a C:\musiccloud\departaments\suport_tecnic
+2026-12-10 16:39:02 [INFO] Permis F de DL_SuportTecnic_ADM posat a C:\musiccloud\departaments\suport_tecnic
+2026-12-10 16:39:02 [INFO] Carpeta compartida creada C:\musiccloud\departaments\suport_tecnic
+2026-12-10 16:39:02 [INFO] Grup DL_SuportTecnicCompartida_R creat
+2026-12-10 16:39:02 [INFO] Grup DL_SuportTecnicCompartida_RW creat
+2026-12-10 16:39:02 [INFO] Grup DL_SuportTecnicCompartida_ADM creat
+2026-12-10 16:39:02 [INFO] Permis RX de DL_SuportTecnicCompartida_R posat a C:\musiccloud\departaments\suport_tecnic\compartida
+2026-12-10 16:39:03 [INFO] Permis M de DL_SuportTecnicCompartida_RW posat a C:\musiccloud\departaments\suport_tecnic\compartida
+2026-12-10 16:39:03 [INFO] Permis F de DL_SuportTecnicCompartida_ADM posat a C:\musiccloud\departaments\suport_tecnic\compartida
+2026-12-10 16:39:03 [INFO] Carpeta gestio_departament creada C:\musiccloud\departaments\suport_tecnic
+2026-12-10 16:39:03 [INFO] Grup DL_SuportTecnicGestioDepartament_R creat
+2026-12-10 16:39:03 [INFO] Grup DL_SuportTecnicGestioDepartament_RW creat
+2026-12-10 16:39:03 [INFO] Grup DL_SuportTecnicGestioDepartament_ADM creat
+2026-12-10 16:39:03 [INFO] Permis RX de DL_SuportTecnicGestioDepartament_R posat a C:\musiccloud\departaments\suport_tecnic\gestio_departament
+2026-12-10 16:39:03 [INFO] Permis M de DL_SuportTecnicGestioDepartament_RW posat a C:\musiccloud\departaments\suport_tecnic\gestio_departament
+2026-12-10 16:39:03 [INFO] Permis F de DL_SuportTecnicGestioDepartament_ADM posat a C:\musiccloud\departaments\suport_tecnic\gestio_departament
+2026-12-10 16:39:03 [INFO] Carpeta incidencies creada C:\musiccloud\departaments\suport_tecnic
+2026-12-10 16:39:03 [INFO] Grup DL_SuportTecnicIncidencies_R creat
+2026-12-10 16:39:03 [INFO] Grup DL_SuportTecnicIncidencies_RW creat
+2026-12-10 16:39:03 [INFO] Grup DL_SuportTecnicIncidencies_ADM creat
+2026-12-10 16:39:03 [INFO] Permis RX de DL_SuportTecnicIncidencies_R posat a C:\musiccloud\departaments\suport_tecnic\incidencies
+2026-12-10 16:39:03 [INFO] Permis M de DL_SuportTecnicIncidencies_RW posat a C:\musiccloud\departaments\suport_tecnic\incidencies
+2026-12-10 16:39:03 [INFO] Permis F de DL_SuportTecnicIncidencies_ADM posat a C:\musiccloud\departaments\suport_tecnic\incidencies
+2026-12-10 16:39:03 [INFO] Carpeta scripts creada C:\musiccloud\departaments\suport_tecnic
+2026-12-10 16:39:03 [INFO] Grup DL_SuportTecnicScripts_R creat
+2026-12-10 16:39:03 [INFO] Grup DL_SuportTecnicScripts_RW creat
+2026-12-10 16:39:03 [INFO] Grup DL_SuportTecnicScripts_ADM creat
+2026-12-10 16:39:03 [INFO] Permis RX de DL_SuportTecnicScripts_R posat a C:\musiccloud\departaments\suport_tecnic\scripts
+2026-12-10 16:39:03 [INFO] Permis M de DL_SuportTecnicScripts_RW posat a C:\musiccloud\departaments\suport_tecnic\scripts
+2026-12-10 16:39:03 [INFO] Permis F de DL_SuportTecnicScripts_ADM posat a C:\musiccloud\departaments\suport_tecnic\scripts
+2026-12-10 16:39:03 [INFO] Carpeta produccio_musical creada C:\musiccloud\departaments
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusical_R creat
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusical_RW creat
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusical_ADM creat
+2026-12-10 16:39:03 [INFO] Permis RX de DL_ProduccioMusical_R posat a C:\musiccloud\departaments\produccio_musical
+2026-12-10 16:39:03 [INFO] Permis M de DL_ProduccioMusical_RW posat a C:\musiccloud\departaments\produccio_musical
+2026-12-10 16:39:03 [INFO] Permis F de DL_ProduccioMusical_ADM posat a C:\musiccloud\departaments\produccio_musical
+2026-12-10 16:39:03 [INFO] Carpeta compartida creada C:\musiccloud\departaments\produccio_musical
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusicalCompartida_R creat
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusicalCompartida_RW creat
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusicalCompartida_ADM creat
+2026-12-10 16:39:03 [INFO] Permis RX de DL_ProduccioMusicalCompartida_R posat a C:\musiccloud\departaments\produccio_musical\compartida
+2026-12-10 16:39:03 [INFO] Permis M de DL_ProduccioMusicalCompartida_RW posat a C:\musiccloud\departaments\produccio_musical\compartida
+2026-12-10 16:39:03 [INFO] Permis F de DL_ProduccioMusicalCompartida_ADM posat a C:\musiccloud\departaments\produccio_musical\compartida
+2026-12-10 16:39:03 [INFO] Carpeta gestio_departament creada C:\musiccloud\departaments\produccio_musical
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusicalGestioDepartament_R creat
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusicalGestioDepartament_RW creat
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusicalGestioDepartament_ADM creat
+2026-12-10 16:39:03 [INFO] Permis RX de DL_ProduccioMusicalGestioDepartament_R posat a C:\musiccloud\departaments\produccio_musical\gestio_departament
+2026-12-10 16:39:03 [INFO] Permis M de DL_ProduccioMusicalGestioDepartament_RW posat a C:\musiccloud\departaments\produccio_musical\gestio_departament
+2026-12-10 16:39:03 [INFO] Permis F de DL_ProduccioMusicalGestioDepartament_ADM posat a C:\musiccloud\departaments\produccio_musical\gestio_departament
+2026-12-10 16:39:03 [INFO] Carpeta artistes creada C:\musiccloud\departaments\produccio_musical
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusicalArtistes_R creat
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusicalArtistes_RW creat
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusicalArtistes_ADM creat
+2026-12-10 16:39:03 [INFO] Permis RX de DL_ProduccioMusicalArtistes_R posat a C:\musiccloud\departaments\produccio_musical\artistes
+2026-12-10 16:39:03 [INFO] Permis M de DL_ProduccioMusicalArtistes_RW posat a C:\musiccloud\departaments\produccio_musical\artistes
+2026-12-10 16:39:03 [INFO] Permis F de DL_ProduccioMusicalArtistes_ADM posat a C:\musiccloud\departaments\produccio_musical\artistes
+2026-12-10 16:39:03 [INFO] Carpeta cataleg creada C:\musiccloud\departaments\produccio_musical
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusicalCataleg_R creat
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusicalCataleg_RW creat
+2026-12-10 16:39:03 [INFO] Grup DL_ProduccioMusicalCataleg_ADM creat
+2026-12-10 16:39:03 [INFO] Permis RX de DL_ProduccioMusicalCataleg_R posat a C:\musiccloud\departaments\produccio_musical\cataleg
+2026-12-10 16:39:03 [INFO] Permis M de DL_ProduccioMusicalCataleg_RW posat a C:\musiccloud\departaments\produccio_musical\cataleg
+2026-12-10 16:39:03 [INFO] Permis F de DL_ProduccioMusicalCataleg_ADM posat a C:\musiccloud\departaments\produccio_musical\cataleg
+2026-12-10 16:39:03 [INFO] Carpeta informatica creada C:\musiccloud\departaments
+2026-12-10 16:39:03 [INFO] Grup DL_Informatica_R creat
+2026-12-10 16:39:03 [INFO] Grup DL_Informatica_RW creat
+2026-12-10 16:39:03 [INFO] Grup DL_Informatica_ADM creat
+2026-12-10 16:39:03 [INFO] Permis RX de DL_Informatica_R posat a C:\musiccloud\departaments\informatica
+2026-12-10 16:39:03 [INFO] Permis M de DL_Informatica_RW posat a C:\musiccloud\departaments\informatica
+2026-12-10 16:39:03 [INFO] Permis F de DL_Informatica_ADM posat a C:\musiccloud\departaments\informatica
+2026-12-10 16:39:03 [INFO] Carpeta compartida creada C:\musiccloud\departaments\informatica
+2026-12-10 16:39:03 [INFO] Grup DL_InformaticaCompartida_R creat
+2026-12-10 16:39:03 [INFO] Grup DL_InformaticaCompartida_RW creat
+2026-12-10 16:39:03 [INFO] Grup DL_InformaticaCompartida_ADM creat
+2026-12-10 16:39:03 [INFO] Permis RX de DL_InformaticaCompartida_R posat a C:\musiccloud\departaments\informatica\compartida
+2026-12-10 16:39:03 [INFO] Permis M de DL_InformaticaCompartida_RW posat a C:\musiccloud\departaments\informatica\compartida
+2026-12-10 16:39:03 [INFO] Permis F de DL_InformaticaCompartida_ADM posat a C:\musiccloud\departaments\informatica\compartida
+2026-12-10 16:39:03 [INFO] Carpeta gestio_departament creada C:\musiccloud\departaments\informatica
+2026-12-10 16:39:03 [INFO] Grup DL_InformaticaGestioDepartament_R creat
+2026-12-10 16:39:03 [INFO] Grup DL_InformaticaGestioDepartament_RW creat
+2026-12-10 16:39:04 [INFO] Grup DL_InformaticaGestioDepartament_ADM creat
+2026-12-10 16:39:04 [INFO] Permis RX de DL_InformaticaGestioDepartament_R posat a C:\musiccloud\departaments\informatica\gestio_departament
+2026-12-10 16:39:04 [INFO] Permis M de DL_InformaticaGestioDepartament_RW posat a C:\musiccloud\departaments\informatica\gestio_departament
+2026-12-10 16:39:04 [INFO] Permis F de DL_InformaticaGestioDepartament_ADM posat a C:\musiccloud\departaments\informatica\gestio_departament
+2026-12-10 16:39:04 [INFO] Carpeta usuaris creada C:\musiccloud
+2026-12-10 16:39:04 [INFO] Grup DL_Usuaris_R creat
+2026-12-10 16:39:04 [INFO] Grup DL_Usuaris_RW creat
+2026-12-10 16:39:04 [INFO] Grup DL_Usuaris_ADM creat
+2026-12-10 16:39:04 [INFO] Permis RX de DL_Usuaris_R posat a C:\musiccloud\usuaris
+2026-12-10 16:39:04 [INFO] Permis M de DL_Usuaris_RW posat a C:\musiccloud\usuaris
+2026-12-10 16:39:04 [INFO] Permis F de DL_Usuaris_ADM posat a C:\musiccloud\usuaris
+2026-12-10 16:39:04 [INFO] Carpeta projectes creada C:\musiccloud
+2026-12-10 16:39:04 [INFO] Grup DL_Projectes_R creat
+2026-12-10 16:39:04 [INFO] Grup DL_Projectes_RW creat
+2026-12-10 16:39:04 [INFO] Grup DL_Projectes_ADM creat
+2026-12-10 16:39:04 [INFO] Permis RX de DL_Projectes_R posat a C:\musiccloud\projectes
+2026-12-10 16:39:04 [INFO] Permis M de DL_Projectes_RW posat a C:\musiccloud\projectes
+2026-12-10 16:39:04 [INFO] Permis F de DL_Projectes_ADM posat a C:\musiccloud\projectes
+2026-12-10 16:39:04 [INFO] Carpeta campanya_estiu creada C:\musiccloud\projectes
+2026-12-10 16:39:04 [INFO] Grup DL_ProjectesCampanyaEstiu_R creat
+2026-12-10 16:39:04 [INFO] Grup DL_ProjectesCampanyaEstiu_RW creat
+2026-12-10 16:39:04 [INFO] Grup DL_ProjectesCampanyaEstiu_ADM creat
+2026-12-10 16:39:04 [INFO] Permis RX de DL_ProjectesCampanyaEstiu_R posat a C:\musiccloud\projectes\campanya_estiu
+2026-12-10 16:39:04 [INFO] Permis M de DL_ProjectesCampanyaEstiu_RW posat a C:\musiccloud\projectes\campanya_estiu
+2026-12-10 16:39:04 [INFO] Permis F de DL_ProjectesCampanyaEstiu_ADM posat a C:\musiccloud\projectes\campanya_estiu
+2026-12-10 16:39:04 [INFO] Carpeta migracio_servidors creada C:\musiccloud\projectes
+2026-12-10 16:39:04 [INFO] Grup DL_ProjectesMigracioServidors_R creat
+2026-12-10 16:39:04 [INFO] Grup DL_ProjectesMigracioServidors_RW creat
+2026-12-10 16:39:04 [INFO] Grup DL_ProjectesMigracioServidors_ADM creat
+2026-12-10 16:39:04 [INFO] Permis RX de DL_ProjectesMigracioServidors_R posat a C:\musiccloud\projectes\migracio_servidors
+2026-12-10 16:39:04 [INFO] Permis M de DL_ProjectesMigracioServidors_RW posat a C:\musiccloud\projectes\migracio_servidors
+2026-12-10 16:39:04 [INFO] Permis F de DL_ProjectesMigracioServidors_ADM posat a C:\musiccloud\projectes\migracio_servidors
+2026-12-10 16:39:04 [INFO] Carpeta nou_cataleg creada C:\musiccloud\projectes
+2026-12-10 16:39:04 [INFO] Grup DL_ProjectesNouCataleg_R creat
+2026-12-10 16:39:04 [INFO] Grup DL_ProjectesNouCataleg_RW creat
+2026-12-10 16:39:04 [INFO] Grup DL_ProjectesNouCataleg_ADM creat
+2026-12-10 16:39:04 [INFO] Permis RX de DL_ProjectesNouCataleg_R posat a C:\musiccloud\projectes\nou_cataleg
+2026-12-10 16:39:04 [INFO] Permis M de DL_ProjectesNouCataleg_RW posat a C:\musiccloud\projectes\nou_cataleg
+2026-12-10 16:39:04 [INFO] Permis F de DL_ProjectesNouCataleg_ADM posat a C:\musiccloud\projectes\nou_cataleg
+2026-12-10 16:39:04 [INFO] Carpeta administracio_sistema creada C:\musiccloud
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistema_R creat
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistema_RW creat
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistema_ADM creat
+2026-12-10 16:39:04 [INFO] Permis RX de DL_AdministracioSistema_R posat a C:\musiccloud\administracio_sistema
+2026-12-10 16:39:04 [INFO] Permis M de DL_AdministracioSistema_RW posat a C:\musiccloud\administracio_sistema
+2026-12-10 16:39:04 [INFO] Permis F de DL_AdministracioSistema_ADM posat a C:\musiccloud\administracio_sistema
+2026-12-10 16:39:04 [INFO] Carpeta backups creada C:\musiccloud\administracio_sistema
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistemaBackups_R creat
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistemaBackups_RW creat
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistemaBackups_ADM creat
+2026-12-10 16:39:04 [INFO] Permis RX de DL_AdministracioSistemaBackups_R posat a C:\musiccloud\administracio_sistema\backups
+2026-12-10 16:39:04 [INFO] Permis M de DL_AdministracioSistemaBackups_RW posat a C:\musiccloud\administracio_sistema\backups
+2026-12-10 16:39:04 [INFO] Permis F de DL_AdministracioSistemaBackups_ADM posat a C:\musiccloud\administracio_sistema\backups
+2026-12-10 16:39:04 [INFO] Carpeta logs creada C:\musiccloud\administracio_sistema
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistemaLogs_R creat
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistemaLogs_RW creat
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistemaLogs_ADM creat
+2026-12-10 16:39:04 [INFO] Permis RX de DL_AdministracioSistemaLogs_R posat a C:\musiccloud\administracio_sistema\logs
+2026-12-10 16:39:04 [INFO] Permis M de DL_AdministracioSistemaLogs_RW posat a C:\musiccloud\administracio_sistema\logs
+2026-12-10 16:39:04 [INFO] Permis F de DL_AdministracioSistemaLogs_ADM posat a C:\musiccloud\administracio_sistema\logs
+2026-12-10 16:39:04 [INFO] Carpeta configuracions creada C:\musiccloud\administracio_sistema
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistemaConfiguracions_R creat
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistemaConfiguracions_RW creat
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistemaConfiguracions_ADM creat
+2026-12-10 16:39:04 [INFO] Permis RX de DL_AdministracioSistemaConfiguracions_R posat a C:\musiccloud\administracio_sistema\configuracions
+2026-12-10 16:39:04 [INFO] Permis M de DL_AdministracioSistemaConfiguracions_RW posat a C:\musiccloud\administracio_sistema\configuracions
+2026-12-10 16:39:04 [INFO] Permis F de DL_AdministracioSistemaConfiguracions_ADM posat a C:\musiccloud\administracio_sistema\configuracions
+2026-12-10 16:39:04 [INFO] Carpeta inventari creada C:\musiccloud\administracio_sistema
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistemaInventari_R creat
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistemaInventari_RW creat
+2026-12-10 16:39:04 [INFO] Grup DL_AdministracioSistemaInventari_ADM creat
+2026-12-10 16:39:04 [INFO] Permis RX de DL_AdministracioSistemaInventari_R posat a C:\musiccloud\administracio_sistema\inventari
+2026-12-10 16:39:04 [INFO] Permis M de DL_AdministracioSistemaInventari_RW posat a C:\musiccloud\administracio_sistema\inventari
+2026-12-10 16:39:04 [INFO] Permis F de DL_AdministracioSistemaInventari_ADM posat a C:\musiccloud\administracio_sistema\inventari
+2026-12-10 16:39:04 [INFO] Script finalitzat
