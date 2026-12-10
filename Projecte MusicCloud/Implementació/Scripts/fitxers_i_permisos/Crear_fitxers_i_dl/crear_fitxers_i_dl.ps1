@@ -6,4 +6,6 @@ param(
 foreach ($linia in Import-Csv $fitxer) {
     $carpeta = $linia.CARPETA
     $ruta = $linia.RUTA
+
+    New-Item -ItemType Directory -Name $carpeta -Path $ruta
 }
