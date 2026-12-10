@@ -12,6 +12,15 @@ function crear-carpeta {
     )
     New-Item -ItemType Directory -Name $carpeta -Path $ruta
 }
+function crear-dl {
+    param(
+        [parameter(mandatory=$true)]
+        [string]$grup
+    )
+    New-ADGroup -Name $grup `
+        -Path "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local" `
+        -GroupScope DomainLocal
+}
 
 ################# Main ##################
 
@@ -23,19 +32,13 @@ foreach ($linia in Import-Csv $fitxer) {
     crear-carpeta -carpeta $carpeta -ruta $ruta
 
     # nomes pot llegir
-    New-ADGroup -Name "DL_${nom_grup}_R" `
-        -Path "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local" `
-        -GroupScope DomainLocal
+    crear-dl -grup "DL_${nom_grup}_R"
 
     # pot llegir i modificar
-    New-ADGroup -Name "DL_${nom_grup}_RW" `
-        -Path "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local" `
-        -GroupScope DomainLocal
+    crear-dl -grup "DL_${nom_grup}_RW"
 
     # o pot fer tot
-    New-ADGroup -Name "DL_${nom_grup}_ADM" `
-        -Path "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local" `
-        -GroupScope DomainLocal
+    crear-dl -grup "DL_${nom_grup}_ADM"
 
     # assignar permisos a dl
     $directori = "$ruta\$carpeta"
