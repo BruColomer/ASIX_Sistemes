@@ -21,6 +21,18 @@ function crear-dl {
         -Path "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local" `
         -GroupScope DomainLocal
 }
+function posar-permis {
+    param(
+        [parameter(mandatory=$true)]
+        [string]$directori,
+        [parameter(mandatory=$true)]
+        [string]$grup,
+        [parameter(mandatory=$true)]
+        [string]$permis
+    )
+    # Oi, ci fa que tambe s'apliqui a les subcarpetes
+    icacls $directori /grant "${grup}:(OI)(CI)$permis"
+}
 
 ################# Main ##################
 
@@ -42,8 +54,7 @@ foreach ($linia in Import-Csv $fitxer) {
 
     # assignar permisos a dl
     $directori = "$ruta\$carpeta"
-    # Oi, ci fa que tambe s'apliqui a les subcarpetes
-    icacls $directori /grant "DL_${nom_grup}_R:(OI)(CI)RX"
-    icacls $directori /grant "DL_${nom_grup}_RW:(OI)(CI)M"
-    icacls $directori /grant "DL_${nom_grup}_ADM:(OI)(CI)F"
+    posar-permis -directori $directori -grup "DL_${nom_grup}_R" -permis "RX"
+    posar-permis -directori $directori -grup "DL_${nom_grup}_RW" -permis "M"
+    posar-permis -directori $directori -grup "DL_${nom_grup}_ADM" -permis "F"
 }
