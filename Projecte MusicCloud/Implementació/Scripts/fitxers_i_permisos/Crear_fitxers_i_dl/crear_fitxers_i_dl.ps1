@@ -3,6 +3,42 @@ param(
     [string]$fitxer = "C:\Users\Administrator\Scripts\Dades\carpetes_a_crear.csv"
 )
 
+$logs = "C:\Users\Administrator\Scripts\Logs\crear_fitxers_i_dl"
+
+function registrar-log {
+    param(
+        [parameter(mandatory=$true)]
+        [string]$nivell,
+        [parameter(mandatory=$true)]
+        [string]$missatge
+    )
+    $data = get-date -format "yyyy-MM-dd HH:mm:ss"
+
+    switch ($nivell) {
+        "INFO" { Write-Information "$data [INFO] $missatge" 6>> "$logs\crear_fitxers_i_dl.log" }
+        "WARN" { Write-Warning "$data [WARN] $missatge" 3>> "$logs\crear_fitxers_i_dl.warn" }
+        "ERR" { (Write-Error "$data [ERR] $missatge" 2>&1).ToString() >> "$logs\crear_fitxers_i_dl.err" }
+    }
+}
+function provar-ruta-logs {
+    if (-not (Test-Path $logs)) {
+        try {
+            New-Item -ItemType Directory -Path $logs -ErrorAction Stop | Out-Null
+        }
+        catch {
+            exit
+        }
+    }
+    if (-not (Test-Path "$logs\crear_fitxers_i_dl.log")) {
+        New-Item -ItemType File -Path "$logs\crear_fitxers_i_dl.log" | Out-Null
+    }
+    if (-not (Test-Path "$logs\crear_fitxers_i_dl.warn")) {
+        New-Item -ItemType File -Path "$logs\crear_fitxers_i_dl.warn" | Out-Null
+    }
+    if (-not (Test-Path "$logs\crear_fitxers_i_dl.err")) {
+        New-Item -ItemType File -Path "$logs\crear_fitxers_i_dl.err" | Out-Null
+    }
+}
 function crear-carpeta {
     param(
         [parameter(mandatory=$true)]
@@ -10,16 +46,31 @@ function crear-carpeta {
         [parameter(mandatory=$true)]
         [string]$ruta
     )
-    New-Item -ItemType Directory -Name $carpeta -Path $ruta
+    try {
+        New-Item -ItemType Directory -Name $carpeta -Path $ruta -ErrorAction Stop | Out-Null
+    }
+    catch {
+        registrar-log "ERR" "$_"
+        return
+    }
+    registrar-log "INFO" "Carpeta $carpeta creada $ruta"
 }
 function crear-dl {
     param(
         [parameter(mandatory=$true)]
         [string]$grup
     )
-    New-ADGroup -Name $grup `
-        -Path "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local" `
-        -GroupScope DomainLocal
+    try {
+        New-ADGroup -Name $grup `
+            -Path "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local" `
+            -GroupScope DomainLocal `
+            -ErrorAction Stop
+    }
+    catch {
+        registrar-log "ERR" "$_"
+        return
+    }
+    registrar-log "INFO" "Grup $grup creat"
 }
 function posar-permis {
     param(
@@ -31,10 +82,20 @@ function posar-permis {
         [string]$permis
     )
     # Oi, ci fa que tambe s'apliqui a les subcarpetes
-    icacls $directori /grant "${grup}:(OI)(CI)$permis"
+    $sortida = icacls $directori /grant "${grup}:(OI)(CI)$permis" 2>&1
+    # icacls no va amb try, si falla el codi de sortida no es 0
+    if ($LASTEXITCODE -ne 0) {
+        # s'agafa de $sortida perque icals no dona $_ 
+        registrar-log "ERR" "$sortida"
+        return
+    }
+    registrar-log "INFO" "Permis $permis de $grup posat a $directori"
 }
 
 ################# Main ##################
+
+provar-ruta-logs
+registrar-log "INFO" "Script executat"
 
 foreach ($linia in Import-Csv $fitxer) {
     $carpeta = $linia.CARPETA
@@ -58,3 +119,5 @@ foreach ($linia in Import-Csv $fitxer) {
     posar-permis -directori $directori -grup "DL_${nom_grup}_RW" -permis "M"
     posar-permis -directori $directori -grup "DL_${nom_grup}_ADM" -permis "F"
 }
+
+registrar-log "INFO" "Script finalitzat"
