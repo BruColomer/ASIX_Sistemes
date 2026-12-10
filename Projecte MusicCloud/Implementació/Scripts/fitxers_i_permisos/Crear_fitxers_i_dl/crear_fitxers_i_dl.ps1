@@ -6,6 +6,22 @@ param(
 foreach ($linia in Import-Csv $fitxer) {
     $carpeta = $linia.CARPETA
     $ruta = $linia.RUTA
+    $nom_grup = $linia.NOM
 
     New-Item -ItemType Directory -Name $carpeta -Path $ruta
+
+    # nomes pot llegir
+    New-ADGroup -Name "DL_${nom_grup}_R" `
+        -Path "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local" `
+        -GroupScope DomainLocal
+
+    # pot llegir i modificar
+    New-ADGroup -Name "DL_${nom_grup}_RW" `
+        -Path "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local" `
+        -GroupScope DomainLocal
+
+    # o pot fer tot
+    New-ADGroup -Name "DL_${nom_grup}_ADM" `
+        -Path "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local" `
+        -GroupScope DomainLocal
 }
