@@ -3,12 +3,24 @@ param(
     [string]$fitxer = "C:\Users\Administrator\Scripts\Dades\carpetes_a_crear.csv"
 )
 
+function crear-carpeta {
+    param(
+        [parameter(mandatory=$true)]
+        [string]$carpeta,
+        [parameter(mandatory=$true)]
+        [string]$ruta
+    )
+    New-Item -ItemType Directory -Name $carpeta -Path $ruta
+}
+
+################# Main ##################
+
 foreach ($linia in Import-Csv $fitxer) {
     $carpeta = $linia.CARPETA
     $ruta = $linia.RUTA
     $nom_grup = $linia.NOM
 
-    New-Item -ItemType Directory -Name $carpeta -Path $ruta
+    crear-carpeta -carpeta $carpeta -ruta $ruta
 
     # nomes pot llegir
     New-ADGroup -Name "DL_${nom_grup}_R" `
