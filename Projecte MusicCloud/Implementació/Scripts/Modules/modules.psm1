@@ -3,7 +3,7 @@ function registrar-log {
         [parameter(mandatory=$true)]
         [string]$nivell,
         [parameter(mandatory=$true)]
-        [string]$missatge
+        [string]$missatge,
         [parameter(mandatory=$true)]
         [string]$nom_log
     )
