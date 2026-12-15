@@ -1,1 +1,4 @@
-2026-12-15 15:17:07 [ERR] Cannot find path 'C:\Users\Administrator\Scripts\Dades\carpetes_a_crear.csv' because it does not exist.
+2026-12-15 15:45:30 [ERR] Cannot find drive. A drive with the name 'Z' does not exist.
+2026-12-15 15:45:30 [ERR] Successfully processed 0 files; Failed processing 1 files Z:\NoExisteix\noexisteis: The system cannot find the path specified.
+2026-12-15 15:45:30 [ERR] Successfully processed 0 files; Failed processing 1 files Z:\NoExisteix\noexisteis: The system cannot find the path specified.
+2026-12-15 15:45:30 [ERR] Z:\NoExisteix\noexisteis: The system cannot find the path specified. Successfully processed 0 files; Failed processing 1 files
