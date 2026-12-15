@@ -91,11 +91,21 @@ function posar-permis {
     }
     registrar-log "INFO" "Permis $permis de $grup posat a $directori"
 }
+function provar-fitxer {
+    try {
+        $fitxer_trobat = Get-Item "$fitxer" -ErrorAction Stop
+    }
+    catch {
+        registrar-log "ERR" "$_"
+        exit
+    }
+}
 
 ################# Main ##################
 
 provar-ruta-logs
 registrar-log "INFO" "Script executat"
+provar-fitxer
 
 foreach ($linia in Import-Csv $fitxer) {
     $carpeta = $linia.CARPETA

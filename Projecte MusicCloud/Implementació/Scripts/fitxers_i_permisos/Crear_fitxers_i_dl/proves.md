@@ -8,4 +8,4 @@ Casos no normals:
 - El nom del fitxer ja existeix pero no te els grups assignats
 - La ruta no existeix
 - El grups es volen assignar a un fitxer que no existeix
-- el csv no existeix
+- el csv no existeix (fet)
