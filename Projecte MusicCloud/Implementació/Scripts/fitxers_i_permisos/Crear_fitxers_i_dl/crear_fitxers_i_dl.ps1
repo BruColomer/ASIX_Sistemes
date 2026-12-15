@@ -4,29 +4,10 @@ param(
 )
 
 $logs = "C:\Users\Administrator\Scripts\Logs\crear_fitxers_i_dl"
-$ruta_log = "$logs\crear_fitxers_i_dl"
+$nom = "crear_fitxers_i_dl"
 
 Import-Module "C:\Users\Administrator\Scripts\Modules\modules.psm1" -DisableNameChecking
 
-function provar-ruta-logs {
-    if (-not (Test-Path $logs)) {
-        try {
-            New-Item -ItemType Directory -Path $logs -ErrorAction Stop | Out-Null
-        }
-        catch {
-            exit
-        }
-    }
-    if (-not (Test-Path "$logs\crear_fitxers_i_dl.log")) {
-        New-Item -ItemType File -Path "$logs\crear_fitxers_i_dl.log" | Out-Null
-    }
-    if (-not (Test-Path "$logs\crear_fitxers_i_dl.warn")) {
-        New-Item -ItemType File -Path "$logs\crear_fitxers_i_dl.warn" | Out-Null
-    }
-    if (-not (Test-Path "$logs\crear_fitxers_i_dl.err")) {
-        New-Item -ItemType File -Path "$logs\crear_fitxers_i_dl.err" | Out-Null
-    }
-}
 function crear-carpeta {
     param(
         [parameter(mandatory=$true)]
@@ -38,10 +19,10 @@ function crear-carpeta {
         New-Item -ItemType Directory -Name $carpeta -Path $ruta -ErrorAction Stop | Out-Null
     }
     catch {
-        registrar-log "ERR" "$_" $ruta_log
+        registrar-log "ERR" "$_" $logs $nom
         return
     }
-    registrar-log "INFO" "Carpeta $carpeta creada $ruta" $ruta_log
+    registrar-log "INFO" "Carpeta $carpeta creada $ruta" $logs $nom
 }
 function crear-dl {
     param(
@@ -55,10 +36,10 @@ function crear-dl {
             -ErrorAction Stop
     }
     catch {
-        registrar-log "ERR" "$_" $ruta_log
+        registrar-log "ERR" "$_" $logs $nom
         return
     }
-    registrar-log "INFO" "Grup $grup creat" $ruta_log
+    registrar-log "INFO" "Grup $grup creat" $logs $nom
 }
 function posar-permis {
     param(
@@ -74,25 +55,25 @@ function posar-permis {
     # icacls no va amb try, si falla el codi de sortida no es 0
     if ($LASTEXITCODE -ne 0) {
         # s'agafa de $sortida perque icals no dona $_ 
-        registrar-log "ERR" "$sortida" $ruta_log
+        registrar-log "ERR" "$sortida" $logs $nom
         return
     }
-    registrar-log "INFO" "Permis $permis de $grup posat a $directori" $ruta_log
+    registrar-log "INFO" "Permis $permis de $grup posat a $directori" $logs $nom
 }
 function provar-fitxer {
     try {
         $fitxer_trobat = Get-Item "$fitxer" -ErrorAction Stop
     }
     catch {
-        registrar-log "ERR" "$_" $ruta_log
+        registrar-log "ERR" "$_" $logs $nom
         exit
     }
 }
 
 ################# Main ##################
 
-provar-ruta-logs
-registrar-log "INFO" "Script executat" $ruta_log
+provar-ruta-logs $logs $nom
+registrar-log "INFO" "Script executat" $logs $nom
 provar-fitxer
 
 foreach ($linia in Import-Csv $fitxer) {
@@ -118,4 +99,4 @@ foreach ($linia in Import-Csv $fitxer) {
     posar-permis -directori $directori -grup "DL_${nom_grup}_ADM" -permis "F"
 }
 
-registrar-log "INFO" "Script finalitzat" $ruta_log
+registrar-log "INFO" "Script finalitzat" $logs $nom
