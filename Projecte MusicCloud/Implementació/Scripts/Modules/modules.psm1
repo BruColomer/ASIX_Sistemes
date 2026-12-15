@@ -44,4 +44,22 @@ function provar-ruta-logs {
     }
 }
 
-Export-ModuleMember -Function registrar-log, provar-ruta-logs
+function provar-fitxercsv {
+    param(
+        [parameter(mandatory=$true)]
+        [string]$fitxer,
+        [parameter(mandatory=$true)]
+        [string]$logs,
+        [parameter(mandatory=$true)]
+        [string]$nom
+    )
+    try {
+        $fitxer_trobat = Get-Item "$fitxer" -ErrorAction Stop
+    }
+    catch {
+        registrar-log "ERR" "$_" $logs $nom
+        exit
+    }
+}
+
+Export-ModuleMember -Function registrar-log, provar-ruta-logs, provar-fitxer
