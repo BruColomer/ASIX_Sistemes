@@ -1,0 +1,102 @@
+param(
+    [Parameter(Mandatory=$false)]
+    [string]$fitxer = "C:\Users\Administrator\Scripts\Dades\carpetes_a_crear.csv"
+)
+
+$logs = "C:\Users\Administrator\Scripts\Logs\crear_fitxers_i_dl"
+$nom = "crear_fitxers_i_dl"
+
+Import-Module "C:\Users\Administrator\Scripts\Modules\modules.psm1" -DisableNameChecking
+
+function crear-carpeta {
+    param(
+        [parameter(mandatory=$true)]
+        [string]$carpeta,
+        [parameter(mandatory=$true)]
+        [string]$ruta
+    )
+    try {
+        New-Item -ItemType Directory -Name $carpeta -Path $ruta -ErrorAction Stop | Out-Null
+    }
+    catch {
+        registrar-log "ERR" "$_" $logs $nom
+        return
+    }
+    registrar-log "INFO" "Carpeta $carpeta creada $ruta" $logs $nom
+}
+function crear-dl {
+    param(
+        [parameter(mandatory=$true)]
+        [string]$grup
+    )
+    try {
+        New-ADGroup -Name $grup `
+            -Path "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local" `
+            -GroupScope DomainLocal `
+            -ErrorAction Stop
+    }
+    catch {
+        registrar-log "ERR" "$_" $logs $nom
+        return
+    }
+    registrar-log "INFO" "Grup $grup creat" $logs $nom
+}
+function posar-permis {
+    param(
+        [parameter(mandatory=$true)]
+        [string]$directori,
+        [parameter(mandatory=$true)]
+        [string]$grup,
+        [parameter(mandatory=$true)]
+        [string]$permis
+    )
+    # Oi, ci fa que tambe s'apliqui a les subcarpetes
+    $sortida = icacls $directori /grant "${grup}:(OI)(CI)$permis" 2>&1
+    # icacls no va amb try, si falla el codi de sortida no es 0
+    if ($LASTEXITCODE -ne 0) {
+        # s'agafa de $sortida perque icals no dona $_ 
+        registrar-log "ERR" "$sortida" $logs $nom
+        return
+    }
+    registrar-log "INFO" "Permis $permis de $grup posat a $directori" $logs $nom
+}
+function provar-fitxer {
+    try {
+        $fitxer_trobat = Get-Item "$fitxer" -ErrorAction Stop
+    }
+    catch {
+        registrar-log "ERR" "$_" $logs $nom
+        exit
+    }
+}
+
+################# Main ##################
+
+provar-ruta-logs $logs $nom
+registrar-log "INFO" "Script executat" $logs $nom
+provar-fitxer
+
+foreach ($linia in Import-Csv $fitxer) {
+    $carpeta = $linia.CARPETA
+    $ruta = $linia.RUTA
+    $nom_grup = $linia.NOM
+
+    crear-carpeta -carpeta $carpeta -ruta $ruta
+
+    # nomes pot llegir
+    crear-dl -grup "DL_${nom_grup}_R"
+
+    # pot llegir i modificar
+    crear-dl -grup "DL_${nom_grup}_RW"
+
+    # o pot fer tot
+    crear-dl -grup "DL_${nom_grup}_ADM"
+
+    # assignar permisos a dl
+    $directori = "$ruta\$carpeta"
+    posar-permis -directori $directori -grup "DL_${nom_grup}_R" -permis "RX"
+    posar-permis -directori $directori -grup "DL_${nom_grup}_RW" -permis "M"
+    posar-permis -directori $directori -grup "DL_${nom_grup}_ADM" -permis "F"
+}
+
+registrar-log "INFO" "Script finalitzat" $logs $nom
