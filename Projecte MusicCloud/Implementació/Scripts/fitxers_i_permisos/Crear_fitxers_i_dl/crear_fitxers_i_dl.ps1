@@ -6,7 +6,7 @@ param(
 $logs = "C:\Users\Administrator\Scripts\Logs\crear_fitxers_i_dl"
 $ruta_log = "$logs\crear_fitxers_i_dl"
 
-Import-Module "C:\Users\Administrator\Scripts\Modules\modules.psm1"
+Import-Module "C:\Users\Administrator\Scripts\Modules\modules.psm1" -DisableNameChecking
 
 function provar-ruta-logs {
     if (-not (Test-Path $logs)) {
