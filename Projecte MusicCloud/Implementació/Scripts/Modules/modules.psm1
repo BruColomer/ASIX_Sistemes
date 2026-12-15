@@ -5,15 +5,43 @@ function registrar-log {
         [parameter(mandatory=$true)]
         [string]$missatge,
         [parameter(mandatory=$true)]
-        [string]$nom_log
+        [string]$logs,
+        [parameter(mandatory=$true)]
+        [string]$nom
     )
     $data = get-date -format "yyyy-MM-dd HH:mm:ss"
 
     switch ($nivell) {
-        "INFO" { Write-Information "$data [INFO] $missatge" 6>> "$nom_log.log" }
-        "WARN" { Write-Warning "$data [WARN] $missatge" 3>> "$nom_log.warn" }
-        "ERR" { (Write-Error "$data [ERR] $missatge" 2>&1).ToString() >> "$nom_log.err" }
+        "INFO" { Write-Information "$data [INFO] $missatge" 6>> "$logs\$nom.log" }
+        "WARN" { Write-Warning "$data [WARN] $missatge" 3>> "$logs\$nom.warn" }
+        "ERR" { (Write-Error "$data [ERR] $missatge" 2>&1).ToString() >> "$logs\$nom.err" }
     }
 }
 
-Export-ModuleMember -Function registrar-log
+function provar-ruta-logs {
+    param(
+        [parameter(mandatory=$true)]
+        [string]$logs,
+        [parameter(mandatory=$true)]
+        [string]$nom
+    )
+    if (-not (Test-Path $logs)) {
+        try {
+            New-Item -ItemType Directory -Path $logs -ErrorAction Stop | Out-Null
+        }
+        catch {
+            exit
+        }
+    }
+    if (-not (Test-Path "$logs\$nom.log")) {
+        New-Item -ItemType File -Path "$logs\$nom.log" | Out-Null
+    }
+    if (-not (Test-Path "$logs\$nom.warn")) {
+        New-Item -ItemType File -Path "$logs\$nom.warn" | Out-Null
+    }
+    if (-not (Test-Path "$logs\$nom.err")) {
+        New-Item -ItemType File -Path "$logs\$nom.err" | Out-Null
+    }
+}
+
+Export-ModuleMember -Function registrar-log, provar-ruta-logs
