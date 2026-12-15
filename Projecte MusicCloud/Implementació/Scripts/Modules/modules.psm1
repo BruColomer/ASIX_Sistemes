@@ -62,4 +62,4 @@ function provar-fitxercsv {
     }
 }
 
-Export-ModuleMember -Function registrar-log, provar-ruta-logs, provar-fitxer
+Export-ModuleMember -Function registrar-log, provar-ruta-logs, provar-fitxercsv
