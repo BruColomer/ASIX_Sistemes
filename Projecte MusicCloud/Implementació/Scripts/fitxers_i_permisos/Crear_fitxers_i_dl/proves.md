@@ -5,7 +5,7 @@ Casos normals:
 
 Casos no normals:
 - El nom del fitxer ja existeix a la mateixa ruta (fet)
-- El nom del fitxer ja existeix pero no te els grups assignats
+- El nom del fitxer ja existeix pero no te els grups assignats (fet)
 - La ruta no existeix (fet)
-- El grups es volen assignar a un fitxer que no existeix
+- El grups es volen assignar a un fitxer que no existeix 
 - el csv no existeix (fet)
