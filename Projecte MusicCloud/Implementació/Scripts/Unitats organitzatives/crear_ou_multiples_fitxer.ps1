@@ -41,18 +41,18 @@ function buscar-uo {
 function crear-uo {
     param(
         [parameter(mandatory=$true)]
-        [string]$nom,
+        [string]$nom_uo,
         [parameter(mandatory=$true)]
         [string]$ruta
     )
     try {
-        New-ADOrganizationalUnit -Name $nom -Path $ruta -ErrorAction Stop
+        New-ADOrganizationalUnit -Name $nom_uo -Path $ruta -ErrorAction Stop
     }
     catch {
         registrar-log "ERR" "$_" $logs $nom
         return
     }
-    registrar-log "INFO" "UO $nom creada a $ruta" $logs $nom
+    registrar-log "INFO" "UO $nom_uo creada a $ruta" $logs $nom
 }
 
 ################# Main ##################
@@ -63,7 +63,7 @@ provar-fitxercsv $fitxer $logs $nom
 
 # Recorrem cada fila del CSV (nom d'UO i ruta)
 foreach ($fila in (Import-Csv $fitxer)) {
-    $nom = $fila.UO
+    $nom_uo = $fila.UO
     $ruta = $fila.RUTA
 
     # Si la ruta no existeix, l'UO va dins d'UO_MusicCloud
@@ -73,13 +73,13 @@ foreach ($fila in (Import-Csv $fitxer)) {
     }
 
     # Si la uo existeix no es crea, sino es crea a la ruta indicada
-    $UO = buscar-uo -nom $nom -ruta $ruta
+    $UO = buscar-uo -nom $nom_uo -ruta $ruta
 
     if (-not $UO) {
-        crear-uo -nom $nom -ruta $ruta
+        crear-uo -nom_uo $nom_uo -ruta $ruta
     }
     else {
-        registrar-log "INFO" "La UO $nom ja existeix" $logs $nom
+        registrar-log "INFO" "La UO $nom_uo ja existeix" $logs $nom
     }
 }
 
