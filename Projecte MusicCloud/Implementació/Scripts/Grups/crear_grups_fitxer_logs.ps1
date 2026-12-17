@@ -11,15 +11,6 @@ import-Module "C:\Users\Administrator\Scripts\Modules\modules.psm1" -DisableName
 # Si la ruta del CSV no existeix, el grup es crea dins d'aquesta
 $ruta_uo_grups = "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local"
 
-function provarfitxer {
-    try {
-        $fitxer_trobat = Get-Item "$fitxer" -ErrorAction Stop
-    }
-    catch {
-        registrar_log "ERR" "$_"
-        exit
-    }
-}
 function provarruta {
     param(
         [parameter(mandatory=$true)]
@@ -101,7 +92,7 @@ function registrar_log {
 
 provar-ruta-logs $logs $nom
 registrar_log "INFO" "Scrip executat"
-provarfitxer
+provar-fitxercsv $fitxer $logs $nom
 
 # recorrem cada fila i crem els grups
 foreach ($linia in (Import-Csv $fitxer)) {
