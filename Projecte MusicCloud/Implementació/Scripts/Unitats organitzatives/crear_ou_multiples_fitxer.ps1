@@ -5,28 +5,11 @@ param(
 $logs = "C:\Users\Administrator\Scripts\Logs\crear_ou_multiples_fitxer"
 $nom = "crear_ou_multiples_fitxer"
 
+Import-Module "C:\Users\Administrator\Scripts\Modules\modules.psm1" -DisableNameChecking
+
 # Si la ruta no existeix, l'UO es crea dins d'aquesta
 $ruta_per_defecte = "OU=UO_MusicCloud,DC=musiccloud,DC=local"
 
-function provar_ruta_logs {
-    if (-not (Test-Path $logs)) {
-        try {
-            New-Item -ItemType Directory -Path $logs -ErrorAction Stop | Out-Null
-        }
-        catch {
-            exit
-        }
-    }
-    if (-not (Test-Path "$logs\crear_ou.log")) {
-        New-Item -ItemType File -Path "$logs\crear_ou.log" | Out-Null
-    }
-    if (-not (Test-Path "$logs\crear_ou.warn")) {
-        New-Item -ItemType File -Path "$logs\crear_ou.warn" | Out-Null
-    }
-    if (-not (Test-Path "$logs\crear_ou.err")) {
-        New-Item -ItemType File -Path "$logs\crear_ou.err" | Out-Null
-    }
-}
 function registrar_log {
     param(
         [parameter(mandatory=$true)]
@@ -40,15 +23,6 @@ function registrar_log {
         "INFO" { Write-Information "$data [INFO] $missatge" 6>> "$logs\crear_ou.log" }
         "WARN" { Write-Warning "$data [WARN] $missatge" 3>> "$logs\crear_ou.warn" }
         "ERR" { Write-Error "$data [ERR] $missatge" 2>> "$logs\crear_ou.err" }
-    }
-}
-function provarfitxer {
-    try {
-        $existeix = Get-Item "$fitxer" -ErrorAction Stop
-    }
-    catch {
-        registrar_log "ERR" "$_"
-        exit
     }
 }
 function provarruta {
