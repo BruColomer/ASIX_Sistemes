@@ -4,7 +4,7 @@ param(
 )
 
 $logs = "C:\Users\Administrator\Scripts\Logs\crear_grups_fitxer"
-
+$nom = "crear_grups_fitxer"
 
 # Si la ruta del CSV no existeix, el grup es crea dins d'aquesta
 $ruta_uo_grups = "OU=UO_Grups,OU=UO_MusicCloud,DC=musiccloud,DC=local"
