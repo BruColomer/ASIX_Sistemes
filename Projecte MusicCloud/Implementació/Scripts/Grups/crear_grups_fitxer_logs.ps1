@@ -80,25 +80,6 @@ function afegir-membre {
     }
     registrar_log "INFO" "Grup $grup_membre afegit a $grup_contenidor"
 }
-function provar_ruta_logs {
-    if (-not (Test-Path $logs)) {
-        try {
-            New-Item -ItemType Directory -Path $logs -ErrorAction Stop | Out-Null
-        }
-        catch {
-            exit
-        }
-    }
-    if (-not (Test-Path "$logs\crear_grups.log")) {
-        New-Item -ItemType File -Path "$logs\crear_grups.log" | Out-Null
-    }
-    if (-not (Test-Path "$logs\crear_grups.warn")) {
-        New-Item -ItemType File -Path "$logs\crear_grups.warn" | Out-Null
-    }
-    if (-not (Test-Path "$logs\crear_grups.err")) {
-        New-Item -ItemType File -Path "$logs\crear_grups.err" | Out-Null
-    }
-}
 function registrar_log {
     param(
         [parameter(mandatory=$true)]
@@ -118,7 +99,7 @@ function registrar_log {
 
 ################# Main ##################
 
-provar_ruta_logs
+provar-ruta-logs $logs $nom
 registrar_log "INFO" "Scrip executat"
 provarfitxer
 
