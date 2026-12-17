@@ -49,10 +49,10 @@ function crear-grup {
         New-ADGroup -Name $nom_del_grup -GroupScope Global -GroupCategory Security -Path $ruta_desti -ErrorAction Stop
     }
     catch {
-        registrar_log "ERR" "$_"
+        registrar-log "ERR" "$_" $logs $nom
         return
     }
-    registrar_log "INFO" "Grup $nom_del_grup crat a $ruta_desti"
+    registrar-log "INFO" "Grup $nom_del_grup creat a $ruta_desti" $logs $nom
 
 }
 function afegir-membre {
@@ -66,32 +66,17 @@ function afegir-membre {
         Add-ADGroupMember -Identity $grup_contenidor -Members $grup_membre -ErrorAction Stop
     }
     catch {
-        registrar_log "ERR" "$_"
+        registrar-log "ERR" "$_" $logs $nom
         return
     }
-    registrar_log "INFO" "Grup $grup_membre afegit a $grup_contenidor"
-}
-function registrar_log {
-    param(
-        [parameter(mandatory=$true)]
-        [string]$nivell,
-        [parameter(mandatory=$true)]
-        [string]$missatge
-    )
-    $data = get-date -format "yyyy-MM-dd HH:mm:ss"
-
-    switch ($nivell) {
-        "INFO" { Write-Information "$data [INFO] $missatge" 6>> "$logs\crear_grups.log" }
-        "WARN" { Write-Warning "$data [WARN] $missatge" 3>> "$logs\crear_grups.warn" }
-        "ERR" { Write-Error "$data [ERR] $missatge" 2>> "$logs\crear_grups.err" }
-    }
+    registrar-log "INFO" "Grup $grup_membre afegit a $grup_contenidor" $logs $nom
 }
 
 
 ################# Main ##################
 
 provar-ruta-logs $logs $nom
-registrar_log "INFO" "Scrip executat"
+registrar-log "INFO" "Scrip executat" $logs $nom
 provar-fitxercsv $fitxer $logs $nom
 
 # recorrem cada fila i crem els grups
@@ -101,7 +86,7 @@ foreach ($linia in (Import-Csv $fitxer)) {
 
     # Si la ruta no existeix, el grup va dins d'UO_Grups
     if (-not (provarruta -ruta_desti $ruta_desti)) {
-        registrar_log "WARN" "No existeix la ruta $ruta_desti, es canvia per la de defecte"
+        registrar-log "WARN" "No existeix la ruta $ruta_desti, es canvia per la de defecte" $logs $nom
         $ruta_desti = $ruta_uo_grups
     }
 
@@ -112,7 +97,7 @@ foreach ($linia in (Import-Csv $fitxer)) {
         crear-grup -nom_del_grup $nom_del_grup -ruta_desti $ruta_desti
     }
     else {
-        registrar_log "INFO" "El grup $nom_del_grup ja existeix"
+        registrar-log "INFO" "El grup $nom_del_grup ja existeix" $logs $nom
     }
 }
 
@@ -123,4 +108,4 @@ foreach ($linia in (Import-Csv $fitxer)) {
     }
 }
 
-registrar_log "INFO" "Script finalitzat"
+registrar-log "INFO" "Script finalitzat" $logs $nom
