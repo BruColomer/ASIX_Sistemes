@@ -72,9 +72,9 @@ function crear-uo {
 
 ################# Main ##################
 
-provar_ruta_logs
+provar-ruta-logs $logs $nom
 registrar_log "INFO" "Escrit executat"
-provarfitxer
+provar-fitxercsv $fitxer $logs $nom
 
 # Recorrem cada fila del CSV (nom d'UO i ruta)
 foreach ($fila in (Import-Csv $fitxer)) {
