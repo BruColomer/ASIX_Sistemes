@@ -1,3 +1,4 @@
+
 function registrar-log {
     param(
         [parameter(mandatory=$true)]
@@ -18,6 +19,7 @@ function registrar-log {
     }
 }
 
+#Prova la ruta dels logs si no existeix la cre
 function provar-ruta-logs {
     param(
         [parameter(mandatory=$true)]
@@ -44,6 +46,7 @@ function provar-ruta-logs {
     }
 }
 
+#Mira si existeis el fitxercsv
 function provar-fitxercsv {
     param(
         [parameter(mandatory=$true)]
