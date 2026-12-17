@@ -3,6 +3,7 @@ param(
     [string]$fitxer = "C:\Users\Administrator\Scripts\Dades\uo_a_crear.csv"
 )
 $logs = "C:\Users\Administrator\Scripts\Logs\crear_ou_multiples_fitxer"
+$nom = "crear_ou_multiples_fitxer"
 
 # Si la ruta no existeix, l'UO es crea dins d'aquesta
 $ruta_per_defecte = "OU=UO_MusicCloud,DC=musiccloud,DC=local"
