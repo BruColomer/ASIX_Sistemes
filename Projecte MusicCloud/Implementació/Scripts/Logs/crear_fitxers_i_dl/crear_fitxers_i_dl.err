@@ -1,1 +1,152 @@
-2026-12-15 17:31:12 [ERR] Cannot find path 'C:\Users\Administrator\Scripts\Dades\carpetes_a_crear.csv' because it does not exist.
+2026-12-17 16:21:05 [ERR] An item with the specified name C:\musiccloud already exists.
+2026-12-17 16:21:05 [ERR] The specified local group already exists.
+2026-12-17 16:21:05 [ERR] The specified local group already exists.
+2026-12-17 16:21:05 [ERR] The specified local group already exists.
+2026-12-17 16:21:05 [ERR] An item with the specified name C:\musiccloud\comu already exists.
+2026-12-17 16:21:05 [ERR] The specified local group already exists.
+2026-12-17 16:21:05 [ERR] The specified local group already exists.
+2026-12-17 16:21:05 [ERR] The specified local group already exists.
+2026-12-17 16:21:05 [ERR] An item with the specified name C:\musiccloud\comu\intercanvi already exists.
+2026-12-17 16:21:05 [ERR] The specified local group already exists.
+2026-12-17 16:21:05 [ERR] The specified local group already exists.
+2026-12-17 16:21:05 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] An item with the specified name C:\musiccloud\comu\plantilles already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] An item with the specified name C:\musiccloud\comu\comunicats already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] An item with the specified name C:\musiccloud\comu\interdepartamental already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] An item with the specified name C:\musiccloud\departaments already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] An item with the specified name C:\musiccloud\departaments\direccio already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] An item with the specified name C:\musiccloud\departaments\direccio\compartida already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] An item with the specified name C:\musiccloud\departaments\direccio\gestio_departament already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] An item with the specified name C:\musiccloud\departaments\direccio\confidencial already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] An item with the specified name C:\musiccloud\departaments\administracio already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] An item with the specified name C:\musiccloud\departaments\administracio\compartida already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] An item with the specified name C:\musiccloud\departaments\administracio\gestio_departament already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] An item with the specified name C:\musiccloud\departaments\administracio\documentacio_interna already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:06 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] An item with the specified name C:\musiccloud\departaments\suport_tecnic already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] An item with the specified name C:\musiccloud\departaments\suport_tecnic\compartida already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] An item with the specified name C:\musiccloud\departaments\suport_tecnic\gestio_departament already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] An item with the specified name C:\musiccloud\departaments\suport_tecnic\incidencies already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] An item with the specified name C:\musiccloud\departaments\suport_tecnic\scripts already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] An item with the specified name C:\musiccloud\departaments\produccio_musical already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] An item with the specified name C:\musiccloud\departaments\produccio_musical\compartida already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] An item with the specified name C:\musiccloud\departaments\produccio_musical\gestio_departament already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] An item with the specified name C:\musiccloud\departaments\produccio_musical\artistes already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] An item with the specified name C:\musiccloud\departaments\produccio_musical\cataleg already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] An item with the specified name C:\musiccloud\departaments\informatica already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] An item with the specified name C:\musiccloud\departaments\informatica\compartida already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:07 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] An item with the specified name C:\musiccloud\departaments\informatica\gestio_departament already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] An item with the specified name C:\musiccloud\usuaris already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] An item with the specified name C:\musiccloud\projectes already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] An item with the specified name C:\musiccloud\projectes\campanya_estiu already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] An item with the specified name C:\musiccloud\projectes\migracio_servidors already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] An item with the specified name C:\musiccloud\projectes\nou_cataleg already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] An item with the specified name C:\musiccloud\administracio_sistema already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] An item with the specified name C:\musiccloud\administracio_sistema\backups already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] An item with the specified name C:\musiccloud\administracio_sistema\logs already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] An item with the specified name C:\musiccloud\administracio_sistema\configuracions already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] An item with the specified name C:\musiccloud\administracio_sistema\inventari already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
+2026-12-17 16:21:08 [ERR] The specified local group already exists.
