@@ -10,21 +10,6 @@ Import-Module "C:\Users\Administrator\Scripts\Modules\modules.psm1" -DisableName
 # Si la ruta no existeix, l'UO es crea dins d'aquesta
 $ruta_per_defecte = "OU=UO_MusicCloud,DC=musiccloud,DC=local"
 
-function registrar_log {
-    param(
-        [parameter(mandatory=$true)]
-        [string]$nivell,
-        [parameter(mandatory=$true)]
-        [string]$missatge
-    )
-    $data = get-date -format "yyyy-MM-dd HH:mm:ss"
-
-    switch ($nivell) {
-        "INFO" { Write-Information "$data [INFO] $missatge" 6>> "$logs\crear_ou.log" }
-        "WARN" { Write-Warning "$data [WARN] $missatge" 3>> "$logs\crear_ou.warn" }
-        "ERR" { Write-Error "$data [ERR] $missatge" 2>> "$logs\crear_ou.err" }
-    }
-}
 function provarruta {
     param(
         [parameter(mandatory=$true)]
@@ -64,16 +49,16 @@ function crear-uo {
         New-ADOrganizationalUnit -Name $nom -Path $ruta -ErrorAction Stop
     }
     catch {
-        registrar_log "ERR" "$_"
+        registrar-log "ERR" "$_" $logs $nom
         return
     }
-    registrar_log "INFO" "UO $nom creada a $ruta"
+    registrar-log "INFO" "UO $nom creada a $ruta" $logs $nom
 }
 
 ################# Main ##################
 
 provar-ruta-logs $logs $nom
-registrar_log "INFO" "Escrit executat"
+registrar-log "INFO" "Escrit executat" $logs $nom
 provar-fitxercsv $fitxer $logs $nom
 
 # Recorrem cada fila del CSV (nom d'UO i ruta)
@@ -83,7 +68,7 @@ foreach ($fila in (Import-Csv $fitxer)) {
 
     # Si la ruta no existeix, l'UO va dins d'UO_MusicCloud
     if (-not (provarruta -ruta $ruta)) {
-        registrar_log "WARN" "No existeis la $ruta es canvia per la de defecte"
+        registrar-log "WARN" "No existeis la $ruta es canvia per la de defecte" $logs $nom
         $ruta = $ruta_per_defecte
     }
 
@@ -94,8 +79,8 @@ foreach ($fila in (Import-Csv $fitxer)) {
         crear-uo -nom $nom -ruta $ruta
     }
     else {
-        registrar_log "INFO" "La UO $nom ja existeix"
+        registrar-log "INFO" "La UO $nom ja existeix" $logs $nom
     }
 }
 
-registrar_log "INFO" "Final de l'escript"
+registrar-log "INFO" "Final de l'escript" $logs $nom
